@@ -1,0 +1,52 @@
+INFO 2026-04-28 15:54:39,286 utils User: angeelll301@gmail.com | Action: INSCRIPTION_REUSSIE | IP: 127.0.0.1 | Details: Nouvel utilisateur inscrit
+INFO 2026-04-28 15:55:20,670 utils User: angeelll301@gmail.com | Action: CONNEXION_REUSSIE | IP: 127.0.0.1 | Details: Connexion réussie depuis IP 127.0.0.1
+INFO 2026-04-28 16:14:17,151 utils User: angeelll301@gmail.com | Action: AJOUT_TACHE | IP: 127.0.0.1 | Details: Ajout de la tâche: tache 1
+INFO 2026-04-28 16:14:19,435 utils User: angeelll301@gmail.com | Action: CHANGEMENT_ETAT_TACHE | IP: 127.0.0.1 | Details: Tâche marquée comme terminée: tache 1
+INFO 2026-04-28 16:14:23,915 utils User: angeelll301@gmail.com | Action: MODIFICATION_TACHE | IP: 127.0.0.1 | Details: Modification de la tâche: tache 1
+INFO 2026-04-28 16:14:30,893 utils User: angeelll301@gmail.com | Action: CHANGEMENT_ETAT_TACHE | IP: 127.0.0.1 | Details: Tâche marquée comme terminée: tache 1
+INFO 2026-04-28 16:28:49,253 utils User: angeelll301@gmail.com | Action: CONNEXION_REUSSIE | IP: 127.0.0.1 | Details: Connexion réussie depuis IP 127.0.0.1
+INFO 2026-04-29 12:57:30,746 utils User: angeelll301@gmail.com | Action: CONNEXION_REUSSIE | IP: 127.0.0.1 | Details: Connexion réussie depuis IP 127.0.0.1
+INFO 2026-04-29 12:57:46,679 utils User: angeelll301@gmail.com | Action: AJOUT_TACHE | IP: 127.0.0.1 | Details: Ajout de la tâche: tache 101
+INFO 2026-04-29 12:57:49,952 utils User: angeelll301@gmail.com | Action: CHANGEMENT_ETAT_TACHE | IP: 127.0.0.1 | Details: Tâche marquée comme terminée: tache 101
+INFO 2026-04-29 12:57:53,632 utils User: angeelll301@gmail.com | Action: MODIFICATION_TACHE | IP: 127.0.0.1 | Details: Modification de la tâche: tache 101
+INFO 2026-04-29 12:57:55,396 utils User: angeelll301@gmail.com | Action: CHANGEMENT_ETAT_TACHE | IP: 127.0.0.1 | Details: Tâche marquée comme reprise: tache 101
+INFO 2026-04-29 12:57:57,038 utils User: angeelll301@gmail.com | Action: CHANGEMENT_ETAT_TACHE | IP: 127.0.0.1 | Details: Tâche marquée comme terminée: tache 101
+INFO 2026-04-29 12:57:57,943 utils User: angeelll301@gmail.com | Action: CHANGEMENT_ETAT_TACHE | IP: 127.0.0.1 | Details: Tâche marquée comme reprise: tache 101
+INFO 2026-04-29 12:57:59,352 utils User: angeelll301@gmail.com | Action: CHANGEMENT_ETAT_TACHE | IP: 127.0.0.1 | Details: Tâche marquée comme terminée: tache 101
+INFO 2026-04-29 12:58:00,329 utils User: angeelll301@gmail.com | Action: CHANGEMENT_ETAT_TACHE | IP: 127.0.0.1 | Details: Tâche marquée comme reprise: tache 101
+INFO 2026-04-29 12:58:03,597 utils User: angeelll301@gmail.com | Action: CHANGEMENT_ETAT_TACHE | IP: 127.0.0.1 | Details: Tâche marquée comme terminée: tache 101
+INFO 2026-04-29 13:12:27,749 utils User: admin@gmail.com | Action: DECONNEXION | IP: 127.0.0.1 | Details: Utilisateur déconnecté
+INFO 2026-04-29 13:12:49,440 utils User: angeelll301@gmail.com | Action: CONNEXION_REUSSIE | IP: 127.0.0.1 | Details: Connexion réussie depuis IP 127.0.0.1
+INFO 2026-04-29 13:14:44,883 utils User: angeelll301@gmail.com | Action: MODIFICATION_PROFIL | IP: 127.0.0.1 | Details: Profil utilisateur modifié
+INFO 2026-04-29 13:14:53,566 utils User: angeelll301@gmail.com | Action: MODIFICATION_PROFIL | IP: 127.0.0.1 | Details: Profil utilisateur modifié
+INFO 2026-04-29 13:18:13,411 utils User: angeelll301@gmail.com | Action: MODIFICATION_PROFIL | IP: 127.0.0.1 | Details: Profil utilisateur modifié
+INFO 2026-04-29 13:19:22,562 utils User: angeelll301@gmail.com | Action: MODIFICATION_PROFIL | IP: 127.0.0.1 | Details: Profil utilisateur modifié
+INFO 2026-04-29 13:20:14,557 utils User: angeelll301@gmail.com | Action: MODIFICATION_PROFIL | IP: 127.0.0.1 | Details: Profil utilisateur modifié
+INFO 2026-04-29 13:21:37,874 utils User: angeelll301@gmail.com | Action: MODIFICATION_PROFIL | IP: 127.0.0.1 | Details: Profil utilisateur modifié
+INFO 2026-04-29 13:23:18,247 utils User: angeelll301@gmail.com | Action: CHANGEMENT_ETAT_TACHE | IP: 127.0.0.1 | Details: Tâche marquée comme terminée: tache 1
+INFO 2026-04-29 13:23:20,764 utils User: angeelll301@gmail.com | Action: CHANGEMENT_ETAT_TACHE | IP: 127.0.0.1 | Details: Tâche marquée comme reprise: tache 1
+INFO 2026-04-29 13:35:36,270 utils User: angeelll301@gmail.com | Action: MODIFICATION_PROFIL | IP: 127.0.0.1 | Details: Profil utilisateur modifié
+INFO 2026-04-29 13:35:48,891 utils User: angeelll301@gmail.com | Action: MODIFICATION_PROFIL | IP: 127.0.0.1 | Details: Profil utilisateur modifié
+INFO 2026-04-29 13:36:01,676 utils User: angeelll301@gmail.com | Action: AJOUT_TACHE | IP: 127.0.0.1 | Details: Ajout de la tâche: tache 101
+INFO 2026-04-29 13:36:10,748 utils User: angeelll301@gmail.com | Action: DECONNEXION | IP: 127.0.0.1 | Details: Utilisateur déconnecté
+INFO 2026-04-29 13:38:47,531 utils User: angeelll301000@gmail.com | Action: INSCRIPTION_REUSSIE | IP: 127.0.0.1 | Details: Nouvel utilisateur inscrit
+INFO 2026-04-29 13:39:10,964 utils User: angeelll301@gmail.com | Action: ECHEC_CONNEXION | IP: 127.0.0.1 | Details: Tentative de connexion échouée pour angeelll301@gmail.com
+INFO 2026-04-29 13:39:18,079 utils User: angeelll301@gmail.com | Action: ECHEC_CONNEXION | IP: 127.0.0.1 | Details: Tentative de connexion échouée pour angeelll301@gmail.com
+INFO 2026-04-29 13:39:22,867 utils User: angeelll301@gmail.com | Action: ECHEC_CONNEXION | IP: 127.0.0.1 | Details: Tentative de connexion échouée pour angeelll301@gmail.com
+INFO 2026-04-29 13:39:26,632 utils User: angeelll301@gmail.com | Action: ECHEC_CONNEXION | IP: 127.0.0.1 | Details: Tentative de connexion échouée pour angeelll301@gmail.com
+INFO 2026-04-29 13:39:30,585 utils User: angeelll301@gmail.com | Action: ECHEC_CONNEXION | IP: 127.0.0.1 | Details: Tentative de connexion échouée pour angeelll301@gmail.com
+INFO 2026-04-29 14:56:31,410 utils User: admin@gmail.com | Action: DECONNEXION | IP: 127.0.0.1 | Details: Utilisateur déconnecté
+INFO 2026-04-29 14:56:47,759 utils User: angeelll301@gmail.com | Action: ECHEC_CONNEXION | IP: 127.0.0.1 | Details: Tentative de connexion échouée pour angeelll301@gmail.com
+INFO 2026-04-29 14:56:59,384 utils User: angeelll301@gmail.com | Action: ECHEC_CONNEXION | IP: 127.0.0.1 | Details: Tentative de connexion échouée pour angeelll301@gmail.com
+INFO 2026-04-29 14:57:23,316 utils User: angeelll301@gmail.com | Action: ECHEC_CONNEXION | IP: 127.0.0.1 | Details: Tentative de connexion échouée pour angeelll301@gmail.com
+INFO 2026-04-29 14:57:48,608 utils User: angeelll301@gmail.com | Action: ECHEC_CONNEXION | IP: 127.0.0.1 | Details: Tentative de connexion échouée pour angeelll301@gmail.com
+INFO 2026-04-29 14:57:53,901 utils User: angeelll301@gmail.com | Action: ECHEC_CONNEXION | IP: 127.0.0.1 | Details: Tentative de connexion échouée pour angeelll301@gmail.com
+INFO 2026-04-29 14:57:54,077 utils User: angeelll301@gmail.com | Action: ECHEC_CONNEXION | IP: 127.0.0.1 | Details: Tentative de connexion échouée pour angeelll301@gmail.com
+INFO 2026-04-29 14:57:54,106 utils User: angeelll301@gmail.com | Action: ECHEC_CONNEXION | IP: 127.0.0.1 | Details: Tentative de connexion échouée pour angeelll301@gmail.com
+INFO 2026-04-29 14:57:55,107 utils User: angeelll301@gmail.com | Action: ECHEC_CONNEXION | IP: 127.0.0.1 | Details: Tentative de connexion échouée pour angeelll301@gmail.com
+INFO 2026-04-29 15:01:27,461 utils User: angeelll301@gmail.com | Action: CONNEXION_REUSSIE | IP: 127.0.0.1 | Details: Connexion réussie depuis IP 127.0.0.1
+INFO 2026-04-29 15:01:35,476 utils User: angeelll301@gmail.com | Action: CHANGEMENT_ETAT_TACHE | IP: 127.0.0.1 | Details: Tâche marquée comme reprise: tache 1
+INFO 2026-04-29 15:03:06,979 utils User: angeelll301@gmail.com | Action: AJOUT_TACHE | IP: 127.0.0.1 | Details: Ajout de la tâche: Programmation de page profile
+INFO 2026-04-29 15:08:36,951 utils User: admin@gmail.com | Action: DECONNEXION | IP: 127.0.0.1 | Details: Utilisateur déconnecté
+INFO 2026-04-29 15:08:56,207 utils User: angeelll301@gmail.com | Action: CONNEXION_REUSSIE | IP: 127.0.0.1 | Details: Connexion réussie depuis IP 127.0.0.1
+INFO 2026-04-29 15:09:07,655 utils User: angeelll301@gmail.com | Action: MODIFICATION_PROFIL | IP: 127.0.0.1 | Details: Profil modifié: username=Nouveau Nom Utilisateur, prenom=Malek, nom=Khadhraoui

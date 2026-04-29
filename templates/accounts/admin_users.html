@@ -1,0 +1,120 @@
+{% extends 'base.html' %} {% block title %}Administration - Utilisateurs{%
+endblock %} {% block content %}
+<div class="card">
+  <div
+    class="card-header bg-danger text-white d-flex justify-content-between align-items-center"
+  >
+    <h4 class="mb-0">
+      <i class="fas fa-users-cog"></i> Gestion des utilisateurs
+    </h4>
+    <span class="badge bg-light text-dark"
+      >Total: {{ users.paginator.count }} utilisateurs</span
+    >
+  </div>
+  <div class="card-body">
+    {% if users %}
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover">
+        <thead class="table-dark">
+          <tr>
+            <th>ID</th>
+            <th>Email</th>
+            <th>Nom complet</th>
+            <th>Rôle</th>
+            <th>Statut</th>
+            <th>Date inscription</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for user_item in users %}
+          <tr>
+            <td>{{ user_item.id }}</td>
+            <td>{{ user_item.email }}</td>
+            <td>{{ user_item.prenom }} {{ user_item.nom }}</td>
+            <td>
+              {% if user_item.role == 'admin' %}
+              <span class="badge bg-danger">Admin</span>
+              {% else %}
+              <span class="badge bg-secondary">User</span>
+              {% endif %}
+            </td>
+            <td>
+              {% if user_item.statut == 'actif' %}
+              <span class="badge bg-success">Actif</span>
+              {% else %}
+              <span class="badge bg-danger">Désactivé</span>
+              {% endif %}
+            </td>
+            <td>{{ user_item.date_creation|date:"d/m/Y" }}</td>
+            <td>
+              {% if user_item.id != user.id %}
+              <form
+                method="post"
+                action="{% url 'admin_toggle_user' user_item.id %}"
+                style="display: inline"
+              >
+                {% csrf_token %}
+                <button
+                  type="submit"
+                  class="btn btn-sm {% if user_item.statut == 'actif' %}btn-warning{% else %}btn-success{% endif %}"
+                >
+                  <i
+                    class="fas {% if user_item.statut == 'actif' %}fa-ban{% else %}fa-check-circle{% endif %}"
+                  ></i>
+                  {% if user_item.statut == 'actif' %}Désactiver{% else
+                  %}Activer{% endif %}
+                </button>
+              </form>
+              <form
+                method="post"
+                action="{% url 'admin_delete_user' user_item.id %}"
+                style="display: inline"
+                onsubmit="return confirm('Supprimer définitivement {{ user_item.email }} ?');"
+              >
+                {% csrf_token %}
+                <button type="submit" class="btn btn-sm btn-danger">
+                  <i class="fas fa-trash"></i> Supprimer
+                </button>
+              </form>
+              {% else %}
+              <span class="text-muted">Vous-même</span>
+              {% endif %}
+            </td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    {% if users.has_other_pages %}
+    <nav>
+      <ul class="pagination justify-content-center">
+        {% if users.has_previous %}
+        <li class="page-item">
+          <a class="page-link" href="?page={{ users.previous_page_number }}"
+            >Précédent</a
+          >
+        </li>
+        {% endif %}
+        <li class="page-item active">
+          <span class="page-link">{{ users.number }}</span>
+        </li>
+        {% if users.has_next %}
+        <li class="page-item">
+          <a class="page-link" href="?page={{ users.next_page_number }}"
+            >Suivant</a
+          >
+        </li>
+        {% endif %}
+      </ul>
+    </nav>
+    {% endif %} {% else %}
+    <div class="text-center py-5">
+      <i class="fas fa-users fa-4x text-muted mb-3"></i>
+      <h5>Aucun utilisateur</h5>
+    </div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

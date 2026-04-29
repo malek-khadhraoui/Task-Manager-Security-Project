@@ -1,0 +1,74 @@
+{% extends 'base.html' %} {% block title %}Admin - Toutes les tâches{% endblock
+%} {% block content %}
+<div class="card">
+  <div class="card-header bg-danger text-white">
+    <h4 class="mb-0">
+      <i class="fas fa-tasks"></i> Toutes les tâches (Administrateur)
+    </h4>
+  </div>
+  <div class="card-body">
+    {% if tasks %}
+    <div class="table-responsive">
+      <table class="table table-bordered table-hover">
+        <thead class="table-dark">
+          <tr>
+            <th>ID</th>
+            <th>Utilisateur</th>
+            <th>Titre</th>
+            <th>Description</th>
+            <th>Statut</th>
+            <th>Créée le</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for task in tasks %}
+          <tr>
+            <td>{{ task.id }}</td>
+            <td>{{ task.user.email }}</td>
+            <td>{{ task.titre }}</td>
+            <td>{{ task.description|truncatechars:50|default:"-" }}</td>
+            <td>
+              {% if task.etat %}
+              <span class="badge bg-success">Terminée</span>
+              {% else %}
+              <span class="badge bg-warning">En cours</span>
+              {% endif %}
+            </td>
+            <td>{{ task.date_creation|date:"d/m/Y H:i" }}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+
+    {% if tasks.has_other_pages %}
+    <nav>
+      <ul class="pagination justify-content-center">
+        {% if tasks.has_previous %}
+        <li class="page-item">
+          <a class="page-link" href="?page={{ tasks.previous_page_number }}"
+            >Précédent</a
+          >
+        </li>
+        {% endif %}
+        <li class="page-item active">
+          <span class="page-link">{{ tasks.number }}</span>
+        </li>
+        {% if tasks.has_next %}
+        <li class="page-item">
+          <a class="page-link" href="?page={{ tasks.next_page_number }}"
+            >Suivant</a
+          >
+        </li>
+        {% endif %}
+      </ul>
+    </nav>
+    {% endif %} {% else %}
+    <div class="text-center py-5">
+      <i class="fas fa-clipboard-list fa-4x text-muted mb-3"></i>
+      <h5>Aucune tâche dans le système</h5>
+    </div>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}
